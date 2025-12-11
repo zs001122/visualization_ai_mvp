@@ -1,0 +1,2 @@
+# visualization_ai_mvp
+基于大模型的智能数据可视化图表生成系统
